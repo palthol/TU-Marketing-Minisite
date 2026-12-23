@@ -1,8 +1,3 @@
-const primarySiteFromEnv =
-  typeof import.meta.env.PUBLIC_PRIMARY_SITE_URL === 'string'
-    ? import.meta.env.PUBLIC_PRIMARY_SITE_URL
-    : '';
-
 export const siteConfig = {
   business: {
     name: 'Temple Underground',
@@ -12,15 +7,15 @@ export const siteConfig = {
     email: 'templeundergroundhq@gmail.com',
     addressLine1: '1810 Ivy Lane',
     cityStateZip: 'Morristown, TN 37814',
+    city: 'Morristown',
+    behindLandmark: 'Behind Buffalo Trail',
     mapUrl:
-      'https://www.google.com/maps/search/?api=1&query=1810+Ivy+Lane+Morristown+TN+37814',
-  },
-  urls: {
-    primaryWebsite:
-      primarySiteFromEnv || 'https://templeunderground.com',
+      'https://www.google.com/maps/search/?api=1&query=Temple+Underground+1810+Ivy+Lane+Morristown+TN+37814',
+    googleListingUrl:
+      'https://www.google.com/maps/search/?api=1&query=Temple+Underground+1810+Ivy+Lane+Morristown+TN+37814',
   },
   socials: {
-    instagram: 'https://instagram.com/templeunderground',
+    facebook: 'https://www.facebook.com/ANGELSGYMSINGH',
   },
   analytics: {
     plausibleDomain:

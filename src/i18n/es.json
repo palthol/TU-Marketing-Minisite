@@ -1,30 +1,47 @@
 {
   "seo": {
     "title": "Temple Underground | Primera clase gratis — Boxeo y BJJ",
-    "description": "Temple Underground en Morristown, Tennessee. Entrenamiento integrado estilo Vale Tudo: boxeo, Jiu-Jitsu brasileño y acondicionamiento de combate. Tu primera clase es gratis."
+    "description": "Temple Underground en Morristown, Tennessee. Boxeo y Jiu-Jitsu brasileño dirigidos por coaches. Tu primera clase es gratis."
   },
   "nav": {
     "why": "Por qué",
+    "reviews": "Reseñas",
     "schedule": "Horario",
     "pricing": "Precios",
+    "faq": "Preguntas",
     "contact": "Contacto",
-    "mainSite": "Sitio completo",
     "langSwitch": "English"
   },
   "address": {
-    "line2": "Ubicado detrás de la estación de bomberos"
+    "line2": "Detrás de Buffalo Trail",
+    "footerLine": "1810 Ivy Lane, Morristown · Detrás de Buffalo Trail"
   },
   "hero": {
     "eyebrow": "Morristown, Tennessee",
-    "titleLine1": "Temple Underground",
-    "titleLine2": "Vale Tudo",
-    "subtitle": "Boxeo y Jiu-Jitsu brasileño como un solo sistema de combate integrado.",
-    "firstClassFree": "Primera clase gratis",
-    "bookTrial": "Reserva tu clase gratis",
+    "title": "TEMPLE UNDERGROUND",
+    "subtitle": "Boxeo y Jiu-Jitsu",
+    "bookTrial": "Reservar clase gratis",
     "call": "Llamar",
     "text": "Mensaje",
     "directions": "Cómo llegar",
-    "quickContact": "Contacto rápido"
+    "callOrText": "Llamar o escribir"
+  },
+  "reviews": {
+    "eyebrow": "Reseñas de Google",
+    "badge": "4.7 ★ · 25 reseñas de Google",
+    "attribution": "— Google Review",
+    "quotes": [
+      "In 9 months I went from a chunky truck driver to an in shape NAGA gold medalist, and an IBJJF Bronze medalist, the results speak for themselves... The kids program is outstanding, my kids are part of it as well. Their confidence has shot through the roof since they have been a part of it.",
+      "My husband and two boys (7 and 4) have been training here and they love it. The coaches are great, they know jiu jitsu and how to teach it well. They are awesome with the kids classes, and offer training for competitions when the time is right.",
+      "Skilled instructors, taught me to survive and to breathe."
+    ],
+    "medals": "Equipo de competencia — 89 medallas Smoothcomp",
+    "privates": "Clases privadas disponibles a petición."
+  },
+  "coach": {
+    "eyebrow": "El gym",
+    "title": "Boxeo y BJJ en Morristown, dirigidos por coaches",
+    "body": "Temple Underground es un espacio dirigido por coaches para boxeo y Jiu-Jitsu brasileño. Las clases trabajan respiración, estructura y habilidad práctica — para quien llega por primera vez y para el equipo de competencia."
   },
   "why": {
     "eyebrow": "Por qué Temple Underground",
@@ -33,7 +50,7 @@
     "cards": [
       {
         "title": "Striking y grappling integrados",
-        "body": "Boxeo, lucha y Jiu-Jitsu brasileño enseñados como un solo sistema estilo Vale Tudo — no en silos separados."
+        "body": "Boxeo, lucha y Jiu-Jitsu brasileño enseñados como un solo sistema — no en silos separados."
       },
       {
         "title": "Respiración, estructura y movimiento",
@@ -43,8 +60,7 @@
         "title": "Comunidad basada en responsabilidad y respeto",
         "body": "Un ambiente disciplinado donde los compañeros se apoyan — estándares claros, retroalimentación honesta y progreso compartido."
       }
-    ],
-    "mainSiteLink": "Ver programas en nuestro sitio principal"
+    ]
   },
   "schedule": {
     "eyebrow": "Horario",
@@ -86,6 +102,28 @@
       "detail": "Clases grupales ilimitadas entre semana + open mat dominical"
     }
   },
+  "faq": {
+    "eyebrow": "Principiantes",
+    "title": "Preguntas de la primera clase",
+    "items": [
+      {
+        "question": "¿Qué me pongo?",
+        "answer": "Ropa deportiva. No necesitas gi ni guantes para la clase gratis."
+      },
+      {
+        "question": "¿Necesito experiencia?",
+        "answer": "No. Las clases son para principiantes. Los coaches te ubican y te explican el espacio."
+      },
+      {
+        "question": "¿De qué edad son las clases para niños?",
+        "answer": "Las edades de las clases para niños aún deben confirmarse con Dante. No tomes ningún rango de edad en esta página como definitivo."
+      },
+      {
+        "question": "¿Cómo encuentro la entrada?",
+        "answer": "1810 Ivy Lane, Morristown · Detrás de Buffalo Trail."
+      }
+    ]
+  },
   "cta": {
     "eyebrow": "Comienza hoy",
     "title": "Agenda tu clase gratis",
@@ -95,11 +133,67 @@
     "email": "Correo",
     "directions": "Cómo llegar",
     "bookFreeClass": "Reservar clase gratis",
-    "stickyLabel": "Primera clase gratis"
+    "stickyLabel": "Reservar clase gratis"
   },
   "footer": {
     "rights": "Todos los derechos reservados.",
-    "location": "Morristown, Tennessee"
+    "location": "Morristown, Tennessee",
+    "facebook": "Facebook",
+    "privacy": "Privacidad",
+    "terms": "Términos"
+  },
+  "legal": {
+    "back": "Volver al sitio",
+    "updated": "Última actualización: diciembre de 2026",
+    "smsDisclosure": "Responde STOP para cancelar; pueden aplicar tarifas de mensajes y datos; la información móvil nunca se comparte con terceros para marketing.",
+    "privacy": {
+      "nav": "Privacidad",
+      "title": "Política de privacidad",
+      "seoTitle": "Política de privacidad | Temple Underground",
+      "seoDescription": "Cómo Temple Underground recopila y usa la información de reservas y contacto, incluido el opt-out de SMS.",
+      "sections": [
+        {
+          "title": "Quiénes somos",
+          "body": "Temple Underground es un gym de boxeo y Jiu-Jitsu brasileño en 1810 Ivy Lane, Morristown, TN 37814. Contáctanos al (423) 523-9167 o templeundergroundhq@gmail.com."
+        },
+        {
+          "title": "Información que recopilamos",
+          "body": "Cuando usas el formulario de reserva o contacto, recopilamos los datos que envías: nombre, correo, teléfono, metas de entrenamiento, horario preferido y notas. Si nos llamas, escribes o envías un correo, también tenemos la información de contacto que compartes en esa conversación."
+        },
+        {
+          "title": "Cómo la usamos",
+          "body": "Usamos esta información para responderte, agendar una clase y operar el gym. No vendemos información personal."
+        },
+        {
+          "title": "Mensajes de texto",
+          "body": "Si nos das un número móvil, podemos enviarte un mensaje sobre tu clase o consulta. Responde STOP para cancelar; pueden aplicar tarifas de mensajes y datos; la información móvil nunca se comparte con terceros para marketing."
+        }
+      ]
+    },
+    "terms": {
+      "nav": "Términos",
+      "title": "Términos de uso",
+      "seoTitle": "Términos de uso | Temple Underground",
+      "seoDescription": "Términos para usar el sitio de Temple Underground, el formulario de reserva y el contacto por SMS.",
+      "sections": [
+        {
+          "title": "Uso de este sitio",
+          "body": "Este sitio informa sobre las clases, el horario, los precios y la reserva de una clase gratis en Temple Underground. No envíes datos de contacto falsos."
+        },
+        {
+          "title": "Reservar una clase",
+          "body": "Enviar el formulario es una solicitud, no una reserva confirmada, hasta que respondamos. Los cupos, el horario y los precios pueden cambiar. El entrenamiento es físico; sigue las indicaciones de los coaches y las reglas del gym cuando visites."
+        },
+        {
+          "title": "Mensajes de texto",
+          "body": "Al compartir un número móvil, aceptas que podemos enviarte un mensaje sobre tu consulta o clase. Responde STOP para cancelar; pueden aplicar tarifas de mensajes y datos; la información móvil nunca se comparte con terceros para marketing."
+        },
+        {
+          "title": "Contacto",
+          "body": "Preguntas sobre estos términos: (423) 523-9167 o templeundergroundhq@gmail.com. Temple Underground, 1810 Ivy Lane, Morristown, TN 37814."
+        }
+      ]
+    }
   },
   "book": {
     "seo": {

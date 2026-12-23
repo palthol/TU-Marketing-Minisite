@@ -1,0 +1,49 @@
+---
+import { publicImageSrc } from '@/lib/image-path';
+import type { Dictionary } from '@/lib/i18n';
+
+interface Props {
+  copy: Dictionary;
+}
+
+const { copy } = Astro.props;
+
+const photos = [
+  {
+    base: 'community3',
+    alt: 'Athletes bowing on the mats at Temple Underground',
+  },
+  {
+    base: 'grappling',
+    alt: 'Brazilian Jiu-Jitsu training on the mats at Temple Underground',
+  },
+];
+---
+
+<section id="coach" class="coach-section scroll-mt-20">
+  <div class="container-shell coach-split">
+    <div class="coach-split__copy">
+      <p class="section-eyebrow">{copy.coach.eyebrow}</p>
+      <h2 class="display-heading">{copy.coach.title}</h2>
+      <p class="coach-split__body">{copy.coach.body}</p>
+    </div>
+    <div class="coach-split__photos">
+      {photos.map((photo, index) => (
+        <figure class="coach-photo">
+          <picture>
+            <source media="(min-width: 768px)" srcset={publicImageSrc(photo.base, 1200)} type="image/webp" />
+            <source srcset={publicImageSrc(photo.base, 768)} type="image/webp" />
+            <img
+              src={publicImageSrc(photo.base, 768)}
+              alt={photo.alt}
+              width="1200"
+              height="900"
+              loading={index === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+            />
+          </picture>
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>
