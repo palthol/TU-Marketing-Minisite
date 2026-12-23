@@ -10,13 +10,11 @@ interface Props {
 const { copy } = Astro.props;
 ---
 
-<section id="why" class="scroll-mt-20 border-b border-temple-snow/10 py-16 md:py-20">
+<section id="why" class="scroll-mt-20 why-section">
   <div class="container-shell">
     <p class="section-eyebrow">{copy.why.eyebrow}</p>
-    <h2 class="mt-2 max-w-2xl text-3xl font-bold tracking-tight text-temple-snow md:text-4xl">
-      {copy.why.title}
-    </h2>
-    <p class="mt-4 max-w-2xl text-temple-snow/80">{copy.why.description}</p>
+    <h2 class="display-heading mt-2 max-w-2xl">{copy.why.title}</h2>
+    <p class="section-lede">{copy.why.description}</p>
 
     <ul class="why-cards mt-10 grid list-none gap-6 p-0 md:grid-cols-3">
       {copy.why.cards.map((card, index) => (
@@ -37,6 +35,7 @@ const { copy } = Astro.props;
 <script>
   function initWhyCarousels() {
     document.querySelectorAll('.why-carousel').forEach((root) => {
+      if (!(root instanceof HTMLElement)) return;
       if (root.dataset.initialized === 'true') return;
 
       const viewport = root.querySelector('.why-carousel__viewport');
@@ -45,11 +44,11 @@ const { copy } = Astro.props;
       const prevBtn = root.querySelector('.why-carousel__arrow--prev');
       const nextBtn = root.querySelector('.why-carousel__arrow--next');
 
-      if (!viewport || slideEls.length === 0) return;
+      if (!(viewport instanceof HTMLElement) || slideEls.length === 0) return;
 
       root.dataset.initialized = 'true';
 
-      const setActive = (index) => {
+      const setActive = (index: number) => {
         const clamped = Math.max(0, Math.min(index, slideEls.length - 1));
         slideEls.forEach((slide, i) => {
           slide.setAttribute('aria-hidden', i === clamped ? 'false' : 'true');
@@ -59,8 +58,8 @@ const { copy } = Astro.props;
           dot.classList.toggle('is-active', active);
           dot.setAttribute('aria-selected', active ? 'true' : 'false');
         });
-        if (prevBtn) prevBtn.disabled = clamped <= 0;
-        if (nextBtn) nextBtn.disabled = clamped >= slideEls.length - 1;
+        if (prevBtn instanceof HTMLButtonElement) prevBtn.disabled = clamped <= 0;
+        if (nextBtn instanceof HTMLButtonElement) nextBtn.disabled = clamped >= slideEls.length - 1;
       };
 
       const getIndex = () => {
@@ -69,13 +68,14 @@ const { copy } = Astro.props;
         return Math.round(viewport.scrollLeft / slideWidth);
       };
 
-      const scrollToIndex = (index) => {
+      const scrollToIndex = (index: number) => {
         const clamped = Math.max(0, Math.min(index, slideEls.length - 1));
-        viewport.scrollTo({ left: clamped * viewport.clientWidth, behavior: 'smooth' });
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        viewport.scrollTo({ left: clamped * viewport.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
         setActive(clamped);
       };
 
-      let scrollTimer;
+      let scrollTimer: ReturnType<typeof setTimeout> | undefined;
       viewport.addEventListener(
         'scroll',
         () => {
@@ -87,6 +87,7 @@ const { copy } = Astro.props;
 
       dots.forEach((dot) => {
         dot.addEventListener('click', () => {
+          if (!(dot instanceof HTMLElement)) return;
           scrollToIndex(Number(dot.dataset.index ?? 0));
         });
       });
@@ -95,6 +96,7 @@ const { copy } = Astro.props;
       nextBtn?.addEventListener('click', () => scrollToIndex(getIndex() + 1));
 
       viewport.addEventListener('keydown', (event) => {
+        if (!(event instanceof KeyboardEvent)) return;
         const current = getIndex();
         if (event.key === 'ArrowRight' && current < slideEls.length - 1) {
           event.preventDefault();

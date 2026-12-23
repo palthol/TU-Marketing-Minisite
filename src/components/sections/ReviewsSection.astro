@@ -1,0 +1,40 @@
+---
+import { siteConfig } from '@/config/site';
+import type { Dictionary } from '@/lib/i18n';
+
+interface Props {
+  copy: Dictionary;
+}
+
+const { copy } = Astro.props;
+---
+
+<section id="reviews" class="reviews-band scroll-mt-20">
+  <div class="container-shell">
+    <p class="section-eyebrow">{copy.reviews.eyebrow}</p>
+    <a
+      class="reviews-badge focus-ring"
+      href={siteConfig.business.googleListingUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      {copy.reviews.badge}
+    </a>
+
+    <ul class="reviews-grid">
+      {copy.reviews.quotes.map((quote) => (
+        <li class="review-card">
+          <blockquote class="review-card__quote">
+            <p>“{quote}”</p>
+            <footer>{copy.reviews.attribution}</footer>
+          </blockquote>
+        </li>
+      ))}
+    </ul>
+
+    <div class="reviews-notes">
+      <p class="reviews-notes__medals">{copy.reviews.medals}</p>
+      <p class="reviews-notes__privates">{copy.reviews.privates}</p>
+    </div>
+  </div>
+</section>

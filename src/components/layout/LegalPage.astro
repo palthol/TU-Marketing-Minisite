@@ -1,0 +1,44 @@
+---
+import BaseLayout from '@/components/layout/BaseLayout.astro';
+import Footer from '@/components/layout/Footer.astro';
+import Header from '@/components/layout/Header.astro';
+import type { Dictionary, Locale } from '@/lib/i18n';
+import { localePath } from '@/lib/urls';
+
+interface Props {
+  locale: Locale;
+  copy: Dictionary;
+  canonicalPath: string;
+  page: 'privacy' | 'terms';
+}
+
+const { locale, copy, canonicalPath, page } = Astro.props;
+const legal = copy.legal[page];
+---
+
+<BaseLayout
+  title={legal.seoTitle}
+  description={legal.seoDescription}
+  locale={locale}
+  canonicalPath={canonicalPath}
+  includeAlternates={false}
+>
+  <Header locale={locale} copy={copy} />
+  <main class="legal-page">
+    <article class="container-shell legal-page__article">
+      <p class="section-eyebrow">{copy.legal.updated}</p>
+      <h1 class="display-heading">{legal.title}</h1>
+      <a class="legal-page__back focus-ring" href={localePath(locale)}>{copy.legal.back}</a>
+
+      {legal.sections.map((section) => (
+        <section class="legal-page__section">
+          <h2>{section.title}</h2>
+          <p>{section.body}</p>
+        </section>
+      ))}
+
+      <p class="legal-page__sms">{copy.legal.smsDisclosure}</p>
+    </article>
+  </main>
+  <Footer locale={locale} copy={copy} />
+</BaseLayout>

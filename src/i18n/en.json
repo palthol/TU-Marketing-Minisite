@@ -1,50 +1,66 @@
 {
   "seo": {
     "title": "Temple Underground | Free First Class — Boxing & BJJ",
-    "description": "Temple Underground in Morristown, Tennessee. Integrated Vale Tudo-style training: boxing, Brazilian Jiu-Jitsu, and combat conditioning. Your first class is free."
+    "description": "Temple Underground in Morristown, Tennessee. Coach-led boxing and Brazilian Jiu-Jitsu. Your first class is free."
   },
   "nav": {
     "why": "Why Us",
+    "reviews": "Reviews",
     "schedule": "Schedule",
     "pricing": "Pricing",
+    "faq": "FAQ",
     "contact": "Contact",
-    "mainSite": "Full website",
     "langSwitch": "Español"
   },
   "address": {
-    "line2": "Located behind the fire station"
+    "line2": "Behind Buffalo Trail",
+    "footerLine": "1810 Ivy Lane, Morristown · Behind Buffalo Trail"
   },
   "hero": {
     "eyebrow": "Morristown, Tennessee",
-    "titleLine1": "Temple Underground",
-    "titleLine2": "Vale Tudo",
-    "subtitle": "Boxing & Brazilian Jiu-Jitsu as one integrated combat system.",
-    "firstClassFree": "First class free",
-    "bookTrial": "Book your free class",
+    "title": "TEMPLE UNDERGROUND",
+    "subtitle": "Boxing & Jiu-Jitsu",
+    "bookTrial": "Book free class",
     "call": "Call",
     "text": "Text",
     "directions": "Directions",
-    "quickContact": "Quick contact"
+    "callOrText": "Call or text"
+  },
+  "reviews": {
+    "eyebrow": "Google reviews",
+    "badge": "4.7 ★ · 25 Google reviews",
+    "attribution": "— Google Review",
+    "quotes": [
+      "In 9 months I went from a chunky truck driver to an in shape NAGA gold medalist, and an IBJJF Bronze medalist, the results speak for themselves... The kids program is outstanding, my kids are part of it as well. Their confidence has shot through the roof since they have been a part of it.",
+      "My husband and two boys (7 and 4) have been training here and they love it. The coaches are great, they know jiu jitsu and how to teach it well. They are awesome with the kids classes, and offer training for competitions when the time is right.",
+      "Skilled instructors, taught me to survive and to breathe."
+    ],
+    "medals": "Competition team — 89 Smoothcomp medals",
+    "privates": "Private lessons available on request."
+  },
+  "coach": {
+    "eyebrow": "The gym",
+    "title": "Coach-led boxing and BJJ in Morristown",
+    "body": "Temple Underground is a coach-led room for boxing and Brazilian Jiu-Jitsu. Classes work breath, structure, and practical skill — for first-timers and the competition team."
   },
   "why": {
     "eyebrow": "Why Temple Underground",
     "title": "A complete system. A disciplined room.",
-    "description": "Train in a coach-led environment built around beginner-friendly fundamentals, clear progression, and practical skill development across striking, grappling, movement, and community.",
+    "description": "Train in a coach-led environment built around beginner-friendly fundamentals, clear progression, and practical skill across striking, grappling, movement, and community.",
     "cards": [
       {
         "title": "Integrated striking and grappling",
-        "body": "Boxing, wrestling, and Brazilian Jiu-Jitsu taught as one Vale Tudo-style system — not separate silos."
+        "body": "Boxing, wrestling, and Brazilian Jiu-Jitsu taught as one system — not separate silos."
       },
       {
         "title": "Breath, structure, and movement",
-        "body": "Foundational training pillars that carry into every class: breathing under pressure, solid structure, and efficient movement."
+        "body": "Foundational training that carries into every class: breathing under pressure, solid structure, and efficient movement."
       },
       {
         "title": "Community built on accountability and respect",
         "body": "A disciplined room where partners show up for each other — clear standards, honest feedback, and shared progress."
       }
-    ],
-    "mainSiteLink": "Explore programs on our main site"
+    ]
   },
   "schedule": {
     "eyebrow": "Schedule",
@@ -86,6 +102,28 @@
       "detail": "Unlimited weekday group classes + Sunday open mat"
     }
   },
+  "faq": {
+    "eyebrow": "Beginners",
+    "title": "First class questions",
+    "items": [
+      {
+        "question": "What should I wear?",
+        "answer": "Athletic clothes. You do not need a gi or gloves for the free class."
+      },
+      {
+        "question": "Do I need experience?",
+        "answer": "No. Classes are beginner-friendly. Coaches will place you and explain the room."
+      },
+      {
+        "question": "What ages are kids classes?",
+        "answer": "Kids class ages still need to be confirmed with Dante. Do not treat any age range on this page as final."
+      },
+      {
+        "question": "How do I find the entrance?",
+        "answer": "1810 Ivy Lane, Morristown · Behind Buffalo Trail."
+      }
+    ]
+  },
   "cta": {
     "eyebrow": "Get started",
     "title": "Schedule your free class",
@@ -95,11 +133,67 @@
     "email": "Email",
     "directions": "Directions",
     "bookFreeClass": "Book free class",
-    "stickyLabel": "Free first class"
+    "stickyLabel": "Book free class"
   },
   "footer": {
     "rights": "All rights reserved.",
-    "location": "Morristown, Tennessee"
+    "location": "Morristown, Tennessee",
+    "facebook": "Facebook",
+    "privacy": "Privacy",
+    "terms": "Terms"
+  },
+  "legal": {
+    "back": "Back to site",
+    "updated": "Last updated December 2026",
+    "smsDisclosure": "Reply STOP to opt out; message and data rates may apply; mobile info is never shared with third parties for marketing.",
+    "privacy": {
+      "nav": "Privacy",
+      "title": "Privacy policy",
+      "seoTitle": "Privacy policy | Temple Underground",
+      "seoDescription": "How Temple Underground collects and uses booking and contact information, including SMS opt-out.",
+      "sections": [
+        {
+          "title": "Who we are",
+          "body": "Temple Underground is a boxing and Brazilian Jiu-Jitsu gym at 1810 Ivy Lane, Morristown, TN 37814. Contact us at (423) 523-9167 or templeundergroundhq@gmail.com."
+        },
+        {
+          "title": "Information we collect",
+          "body": "When you use the booking or contact form, we collect the details you submit: name, email, phone number, training goals, preferred time, and any notes. If you call, text, or email us, we also have the contact information you share in that conversation."
+        },
+        {
+          "title": "How we use it",
+          "body": "We use this information to answer you, schedule a class, and run the gym. We do not sell personal information."
+        },
+        {
+          "title": "Text messages",
+          "body": "If you give us a mobile number, we may text you about your class or inquiry. Reply STOP to opt out; message and data rates may apply; mobile info is never shared with third parties for marketing."
+        }
+      ]
+    },
+    "terms": {
+      "nav": "Terms",
+      "title": "Terms of use",
+      "seoTitle": "Terms of use | Temple Underground",
+      "seoDescription": "Terms for using the Temple Underground website, booking form, and SMS contact.",
+      "sections": [
+        {
+          "title": "Using this site",
+          "body": "This site is for information about Temple Underground classes, schedule, pricing, and booking a free class. Do not submit false contact details."
+        },
+        {
+          "title": "Booking a class",
+          "body": "Submitting the form is a request, not a confirmed reservation, until we reply. Class spots, schedule, and pricing can change. Training is physical; follow coach instructions and gym rules when you visit."
+        },
+        {
+          "title": "Text messages",
+          "body": "By sharing a mobile number, you agree we may text you about your inquiry or class. Reply STOP to opt out; message and data rates may apply; mobile info is never shared with third parties for marketing."
+        },
+        {
+          "title": "Contact",
+          "body": "Questions about these terms: (423) 523-9167 or templeundergroundhq@gmail.com. Temple Underground, 1810 Ivy Lane, Morristown, TN 37814."
+        }
+      ]
+    }
   },
   "book": {
     "seo": {
@@ -127,7 +221,7 @@
       "weight-management": "Weight management",
       "youth-inquiry": "Youth training inquiry"
     },
-    "submit": "Send my request",
+    "submit": "Send request",
     "submitting": "Sending…",
     "success": "Thanks — we received your request and will reach out shortly.",
     "errorGeneric": "Something went wrong. Please try again or call us.",

@@ -13,3 +13,12 @@ export function trialUrl(locale: Locale) {
 export function alternateLocale(current: Locale): Locale {
   return current === 'en' ? 'es' : 'en';
 }
+
+export function legalPath(locale: Locale, page: 'privacy' | 'terms') {
+  return locale === 'es' ? `/es/${page}` : `/${page}`;
+}
+
+export function homeHash(locale: Locale, hash: string) {
+  const id = hash.replace(/^#/, '');
+  return `${localePath(locale)}/#${id}`;
+}

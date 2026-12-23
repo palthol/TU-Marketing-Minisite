@@ -29,13 +29,13 @@ const SheetContent = React.forwardRef<
     <DialogPrimitive.Content
       ref={ref}
       className={cn(
-        'fixed inset-y-0 right-0 z-50 flex w-full max-w-sm flex-col border-l border-temple-snow/10 bg-temple-ink p-6 shadow-soft',
+        'fixed inset-y-0 right-0 z-50 flex w-full max-w-sm flex-col border-l border-temple-border bg-temple-ink p-6',
         className,
       )}
       {...props}
     >
       {children}
-      <SheetClose className="absolute right-4 top-4 rounded-sm opacity-70 ring-offset-temple-ink transition-opacity hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-temple-accent">
+      <SheetClose className="absolute right-4 top-4 rounded-none opacity-70 ring-offset-temple-ink transition-opacity hover:opacity-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-temple-accent">
         <X className="h-5 w-5" />
         <span className="sr-only">Close</span>
       </SheetClose>

@@ -14,11 +14,11 @@ const { locale, copy } = Astro.props;
 const { business } = siteConfig;
 ---
 
-<section id="contact" class="scroll-mt-20 py-16 md:py-20">
+<section id="contact" class="scroll-mt-20 cta-section">
   <div class="container-shell">
     <p class="section-eyebrow">{copy.cta.eyebrow}</p>
-    <h2 class="mt-2 text-3xl font-bold text-temple-snow md:text-4xl">{copy.cta.title}</h2>
-    <p class="mt-4 max-w-xl text-temple-snow/80">{copy.cta.description}</p>
+    <h2 class="display-heading mt-2">{copy.cta.title}</h2>
+    <p class="section-lede">{copy.cta.description}</p>
 
     <div class="cta-grid cta-grid--contact mt-10">
       <CtaLink href={`tel:${business.phoneTel}`} event="cta_call" variant="outline" class="cta-btn--block">
