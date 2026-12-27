@@ -89,21 +89,30 @@
     "dropInPrice": "$20",
     "dropInDetail": "Por clase — ideal para viajeros o para probar el gym.",
     "monthlyTitle": "Membresías mensuales",
-    "monthlyNote": "Los planes se basan en la frecuencia con la que entrenas. La constancia y el open mat multiplican el valor.",
+    "monthlyNote": "Elige el plan según la frecuencia con la que entrenas.",
     "tier100": {
+      "name": "Dos veces por semana",
       "price": "$100",
       "per": "/ mes",
-      "detail": "1 clase grupal entre semana por semana + open mat dominical"
+      "detail": "2 clases grupales por semana"
     },
     "tier150": {
+      "name": "Tres veces por semana",
       "price": "$150",
       "per": "/ mes",
-      "detail": "2 clases grupales entre semana por semana + open mat dominical"
+      "detail": "3 clases grupales por semana"
     },
     "tier200": {
+      "name": "Ilimitado",
       "price": "$200",
       "per": "/ mes",
-      "detail": "Clases grupales ilimitadas entre semana + open mat dominical"
+      "detail": "Clases grupales ilimitadas"
+    },
+    "tier400": {
+      "name": "Ilimitado + privadas",
+      "price": "$400",
+      "per": "/ mes",
+      "detail": "Clases grupales ilimitadas más sesiones privadas"
     }
   },
   "faq": {

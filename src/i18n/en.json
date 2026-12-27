@@ -89,21 +89,30 @@
     "dropInPrice": "$20",
     "dropInDetail": "Per class — great for travelers or trying the gym.",
     "monthlyTitle": "Monthly memberships",
-    "monthlyNote": "Plans are built around how often you train. Consistency and open mat multiply the value.",
+    "monthlyNote": "Pick the plan that matches how often you train.",
     "tier100": {
+      "name": "Twice weekly",
       "price": "$100",
       "per": "/ month",
-      "detail": "1 weekday group class per week + Sunday open mat"
+      "detail": "2 group classes per week"
     },
     "tier150": {
+      "name": "Three days",
       "price": "$150",
       "per": "/ month",
-      "detail": "2 weekday group classes per week + Sunday open mat"
+      "detail": "3 group classes per week"
     },
     "tier200": {
+      "name": "Unlimited",
       "price": "$200",
       "per": "/ month",
-      "detail": "Unlimited weekday group classes + Sunday open mat"
+      "detail": "Unlimited group classes"
+    },
+    "tier400": {
+      "name": "Unlimited + private",
+      "price": "$400",
+      "per": "/ month",
+      "detail": "Unlimited group classes plus private sessions"
     }
   },
   "faq": {
