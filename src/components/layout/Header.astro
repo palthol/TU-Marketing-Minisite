@@ -4,7 +4,7 @@ import MobileNav from '@/islands/MobileNav';
 import { siteConfig } from '@/config/site';
 import type { Dictionary } from '@/lib/i18n';
 import type { Locale } from '@/lib/i18n';
-import { alternateLocale, localePath, trialUrl } from '@/lib/urls';
+import { alternateLocale, homeHash, localePath, trialUrl } from '@/lib/urls';
 
 interface Props {
   locale: Locale;
@@ -14,39 +14,38 @@ interface Props {
 const { locale, copy } = Astro.props;
 const alt = alternateLocale(locale);
 const navItems = [
-  { href: '#why', label: copy.nav.why },
-  { href: '#schedule', label: copy.nav.schedule },
-  { href: '#pricing', label: copy.nav.pricing },
-  { href: '#contact', label: copy.nav.contact },
+  { href: homeHash(locale, 'why'), label: copy.nav.why },
+  { href: homeHash(locale, 'reviews'), label: copy.nav.reviews },
+  { href: homeHash(locale, 'schedule'), label: copy.nav.schedule },
+  { href: homeHash(locale, 'pricing'), label: copy.nav.pricing },
+  { href: homeHash(locale, 'faq'), label: copy.nav.faq },
+  { href: homeHash(locale, 'contact'), label: copy.nav.contact },
 ];
 ---
 
-<header class="sticky top-0 z-30 border-b border-temple-snow/10 bg-temple-ink/90 backdrop-blur">
-  <div class="container-shell flex h-16 items-center justify-between gap-4">
-    <a href={localePath(locale)} class="text-sm font-bold tracking-wide text-temple-snow">
-      {siteConfig.business.name}
+<header class="site-header">
+  <div class="container-shell site-header__inner">
+    <a href={localePath(locale)} class="site-lockup" aria-label={siteConfig.business.name}>
+      <img
+        src="/assets/tu-wordmark-a2-nav.svg"
+        alt="TEMPLE UNDERGROUND"
+        class="site-lockup__nav"
+        width="2216"
+        height="253"
+      />
     </a>
 
-    <nav class="hidden items-center gap-6 md:flex">
+    <nav class="site-header__nav" aria-label="Primary">
       {navItems.map((item) => (
-        <a href={item.href} class="text-sm text-temple-snow/80 hover:text-temple-accent">
+        <a href={item.href} class="site-header__link">
           {item.label}
         </a>
       ))}
-      <a href={localePath(alt)} class="text-sm text-temple-accent">
+      <a href={localePath(alt)} class="site-header__link site-header__link--lang">
         {copy.nav.langSwitch}
       </a>
-      <a
-        href={siteConfig.urls.primaryWebsite}
-        data-track="cta_main_site"
-        class="text-sm text-temple-snow/70 hover:text-temple-accent"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {copy.nav.mainSite}
-      </a>
       <CtaLink href={trialUrl(locale)} event="cta_free_class" variant="primary" class="cta-btn--compact">
-        {copy.hero.bookTrial}
+        {copy.cta.bookFreeClass}
       </CtaLink>
     </nav>
 
@@ -56,10 +55,8 @@ const navItems = [
       items={navItems}
       langHref={localePath(alt)}
       langLabel={copy.nav.langSwitch}
-      mainSiteHref={siteConfig.urls.primaryWebsite}
-      mainSiteLabel={copy.nav.mainSite}
       trialHref={trialUrl(locale)}
-      trialLabel={copy.hero.bookTrial}
+      trialLabel={copy.cta.bookFreeClass}
     />
   </div>
 </header>

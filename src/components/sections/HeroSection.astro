@@ -19,36 +19,30 @@ const { business } = siteConfig;
   <HeroBackground />
 
   <div class="hero-content container-shell">
-    <div class="animate-fade-up hero-content__inner">
+    <div class="hero-content__inner">
       <p class="section-eyebrow">{copy.hero.eyebrow}</p>
-      <h1 class="mt-2 md:mt-3">
-        <span class="hero-wordmark-top block">{copy.hero.titleLine1}</span>
-        <span class="hero-wordmark-top hero-wordmark-accent block">{copy.hero.titleLine2}</span>
-      </h1>
-      <p class="hero-subtitle hidden md:block">{copy.hero.subtitle}</p>
+      <h1 class="hero-wordmark-top">{copy.hero.title}</h1>
+      <p class="hero-subtitle">{copy.hero.subtitle}</p>
 
       <div class="hero-cta-stack">
         <CtaLink
           href={trialUrl(locale)}
           event="cta_free_class"
           variant="primary"
-          class="cta-btn--block hero-cta-primary"
+          class="cta-btn--block"
         >
-          <span class="hero-cta-primary__offer">
-            <span class="hero-cta-primary__dot" aria-hidden="true"></span>
-            {copy.hero.firstClassFree}
-          </span>
-          <span class="hero-cta-primary__action">
-            {copy.hero.bookTrial}
-            <svg class="hero-cta-primary__arrow" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
-              <path d="M3.75 9h10.5M9.75 4.5 14.25 9l-4.5 4.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </span>
+          {copy.cta.bookFreeClass}
         </CtaLink>
 
-        <div class="hero-cta-secondary">
-          <p class="hero-cta-quick-label">{copy.hero.quickContact}</p>
+        <a
+          href={`tel:${business.phoneTel}`}
+          class="hero-phone focus-ring"
+          data-track="cta_call"
+        >
+          {copy.hero.callOrText} {business.phone}
+        </a>
 
+        <div class="hero-cta-secondary">
           <div class="hero-cta-quick-grid">
             <CtaLink href={`tel:${business.phoneTel}`} event="cta_call" variant="outline" class="cta-btn--block">
               {copy.hero.call}

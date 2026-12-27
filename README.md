@@ -28,7 +28,8 @@ Copy `.env.example` to `.env`:
 | Variable | Description |
 |----------|-------------|
 | `PUBLIC_PLAUSIBLE_DOMAIN` | Plausible site domain (optional) |
-| `PUBLIC_PRIMARY_SITE_URL` | Main Temple Underground website URL |
+| `PUBLIC_SITE_URL` | Canonical origin for hreflang/canonical tags (optional) |
+| `PUBLIC_LEAD_API_URL` | Booking form API endpoint |
 
 ## Project structure
 
@@ -70,21 +71,21 @@ Multiple slides crossfade with **CSS only** (no carousel library). Prefer 2–3 
 1. Add `src/config/campaigns/your-campaign.ts`
 2. Duplicate page pattern under `src/pages/[lang]/your-campaign.astro`
 3. Override copy keys in i18n or a campaign-specific JSON file
-4. Use QR URLs like `https://go.templeunderground.com/en/?utm_campaign=boxing-poster`
+4. Use QR URLs like `https://your-production-domain/en/?utm_campaign=boxing-poster`
 
 ## Deploy to Vercel
 
 1. Import this repository in [Vercel](https://vercel.com)
 2. Framework preset: **Astro**
 3. Set environment variables from `.env.example`
-4. Add custom domain (e.g. `go.templeunderground.com`)
+4. Add the production custom domain and set `PUBLIC_SITE_URL` to that origin
 
 ## Pre-launch checklist
 
-- [ ] Update real phone, SMS, email, and map URL in `src/config/site.ts`
-- [ ] Set `PUBLIC_PRIMARY_SITE_URL` to the live main site
+- [ ] Confirm phone, SMS, email, and map URL in `src/config/site.ts`
+- [ ] Set `PUBLIC_SITE_URL` to the live origin (used for canonical tags)
 - [ ] Replace placeholder hero: add photos to `public/images/source/` and run `npm run optimize-images`
-- [ ] Review Spanish copy in `src/content/i18n/es.json`
+- [ ] Review Spanish copy in `src/i18n/es.json`
 - [ ] Configure `PUBLIC_PLAUSIBLE_DOMAIN` for analytics
 - [ ] Print QR codes pointing to `https://your-domain/en/?utm_campaign=poster-name`
 

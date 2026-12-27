@@ -3,8 +3,11 @@ import BaseLayout from '@/components/layout/BaseLayout.astro';
 import Footer from '@/components/layout/Footer.astro';
 import Header from '@/components/layout/Header.astro';
 import CTASection from '@/components/sections/CTASection.astro';
+import CoachSection from '@/components/sections/CoachSection.astro';
+import FaqSection from '@/components/sections/FaqSection.astro';
 import HeroSection from '@/components/sections/HeroSection.astro';
 import PricingSection from '@/components/sections/PricingSection.astro';
+import ReviewsSection from '@/components/sections/ReviewsSection.astro';
 import ScheduleSection from '@/components/sections/ScheduleSection.astro';
 import WhySection from '@/components/sections/WhySection.astro';
 import StickyCTA from '@/components/layout/StickyCTA.astro';
@@ -21,13 +24,17 @@ const copy = t(locale);
   description={copy.seo.description}
   locale={locale}
   canonicalPath="/en/"
+  alternatePath=""
 >
   <Header locale={locale} copy={copy} />
   <main>
     <HeroSection locale={locale} copy={copy} />
+    <ReviewsSection copy={copy} />
+    <CoachSection copy={copy} />
     <WhySection copy={copy} />
     <ScheduleSection copy={copy} />
     <PricingSection copy={copy} />
+    <FaqSection copy={copy} />
     <CTASection locale={locale} copy={copy} />
   </main>
   <Footer locale={locale} copy={copy} />

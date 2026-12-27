@@ -183,12 +183,8 @@ export default function LeadForm({ copy, apiUrl, phoneDisplay, phoneTel }: LeadF
         />
       </Field>
 
-      <button type="submit" disabled={submitting} className="cta-btn cta-btn--primary focus-ring cta-btn--block hero-cta-primary">
-        <span className="hero-cta-primary__offer">
-          <span className="hero-cta-primary__dot" aria-hidden="true" />
-          {copy.offerBadge}
-        </span>
-        <span className="hero-cta-primary__action">{submitting ? copy.submitting : copy.submit}</span>
+      <button type="submit" disabled={submitting} className="cta-btn cta-btn--primary focus-ring cta-btn--block">
+        {submitting ? copy.submitting : copy.submit}
       </button>
 
       {statusMessage ? (

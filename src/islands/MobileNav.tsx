@@ -16,8 +16,6 @@ type MobileNavProps = {
   items: NavItem[];
   langHref: string;
   langLabel: string;
-  mainSiteHref: string;
-  mainSiteLabel: string;
   trialHref: string;
   trialLabel: string;
 };
@@ -27,15 +25,13 @@ export default function MobileNav({
   items,
   langHref,
   langLabel,
-  mainSiteHref,
-  mainSiteLabel,
   trialHref,
   trialLabel,
 }: MobileNavProps) {
   return (
     <Sheet>
       <SheetTrigger asChild>
-        <Button variant="ghost" size="icon" className="md:hidden" aria-label="Open menu">
+        <Button variant="ghost" size="icon" className="lg:hidden" aria-label="Open menu">
           <Menu className="h-5 w-5" />
         </Button>
       </SheetTrigger>
@@ -56,15 +52,6 @@ export default function MobileNav({
               {langLabel}
             </a>
           </SheetClose>
-          <a
-            href={mainSiteHref}
-            data-track="cta_main_site"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="cta-btn cta-btn--link focus-ring"
-          >
-            {mainSiteLabel}
-          </a>
           <SheetClose asChild>
             <a href={trialHref} data-track="cta_free_class" className="cta-btn cta-btn--primary focus-ring">
               {trialLabel}
