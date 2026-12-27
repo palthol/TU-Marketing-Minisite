@@ -41,7 +41,11 @@
   "coach": {
     "eyebrow": "El gym",
     "title": "Boxeo y BJJ en Morristown, dirigidos por coaches",
-    "body": "Temple Underground es un espacio dirigido por coaches para boxeo y Jiu-Jitsu brasileño. Las clases trabajan respiración, estructura y habilidad práctica — para quien llega por primera vez y para el equipo de competencia."
+    "body": "Temple Underground es un espacio dirigido por coaches para boxeo y Jiu-Jitsu brasileño. Las clases trabajan respiración, estructura y habilidad práctica — para quien llega por primera vez y para el equipo de competencia.",
+    "photos": [
+      "Dos atletas practicando Jiu-Jitsu brasileño en gi sobre los tapetes azules en Temple Underground, con el ring de boxeo al fondo.",
+      "Atletas haciendo rolling en gi sobre los tapetes azules en Temple Underground."
+    ]
   },
   "why": {
     "eyebrow": "Por qué Temple Underground",
