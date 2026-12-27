@@ -13,8 +13,8 @@
     "langSwitch": "Español"
   },
   "address": {
-    "line2": "Behind Buffalo Trail",
-    "footerLine": "1810 Ivy Lane, Morristown · Behind Buffalo Trail"
+    "line2": "Behind the fire station on Buffalo Trail",
+    "footerLine": "1810 Ivy Lane, Morristown · Behind the fire station on Buffalo Trail"
   },
   "hero": {
     "eyebrow": "Morristown, Tennessee",
@@ -124,7 +124,7 @@
       },
       {
         "question": "How do I find the entrance?",
-        "answer": "1810 Ivy Lane, Morristown · Behind Buffalo Trail."
+        "answer": "1810 Ivy Lane, Morristown · Behind the fire station on Buffalo Trail."
       }
     ]
   },

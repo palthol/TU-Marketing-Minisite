@@ -13,8 +13,8 @@
     "langSwitch": "English"
   },
   "address": {
-    "line2": "Detrás de Buffalo Trail",
-    "footerLine": "1810 Ivy Lane, Morristown · Detrás de Buffalo Trail"
+    "line2": "Detrás de la estación de bomberos en Buffalo Trail",
+    "footerLine": "1810 Ivy Lane, Morristown · Detrás de la estación de bomberos en Buffalo Trail"
   },
   "hero": {
     "eyebrow": "Morristown, Tennessee",
@@ -124,7 +124,7 @@
       },
       {
         "question": "¿Cómo encuentro la entrada?",
-        "answer": "1810 Ivy Lane, Morristown · Detrás de Buffalo Trail."
+        "answer": "1810 Ivy Lane, Morristown · Detrás de la estación de bomberos en Buffalo Trail."
       }
     ]
   },

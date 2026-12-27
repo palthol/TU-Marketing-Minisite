@@ -8,7 +8,7 @@ export const siteConfig = {
     addressLine1: '1810 Ivy Lane',
     cityStateZip: 'Morristown, TN 37814',
     city: 'Morristown',
-    behindLandmark: 'Behind Buffalo Trail',
+    behindLandmark: 'Behind the fire station on Buffalo Trail',
     mapUrl:
       'https://www.google.com/maps/search/?api=1&query=Temple+Underground+1810+Ivy+Lane+Morristown+TN+37814',
     googleListingUrl:
