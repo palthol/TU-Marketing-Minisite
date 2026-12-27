@@ -9,7 +9,7 @@ Update [`src/config/site.ts`](src/config/site.ts):
 - [ ] Real phone number and `phoneTel` / `smsTel` (E.164 format, e.g. `+14235551234`)
 - [ ] Real email address
 - [ ] Street address and Google Maps link
-- [ ] `PUBLIC_PRIMARY_SITE_URL` in Vercel → live main website
+- [ ] `PUBLIC_SITE_URL` in Vercel → live origin for canonical tags
 
 ## Content
 
@@ -32,26 +32,26 @@ Update [`src/config/site.ts`](src/config/site.ts):
 
 - [ ] Connect GitHub repo
 - [ ] Production deploy succeeds (`npm run build`)
-- [ ] Custom domain + SSL (e.g. `go.templeunderground.com`)
+- [ ] Custom domain + SSL
 
 ## QR codes for print
 
 Recommended default URL:
 
 ```
-https://go.templeunderground.com/en/?utm_campaign=poster-morristown-2025
+https://your-production-domain/en/?utm_campaign=poster-morristown-2025
 ```
 
 Spanish poster:
 
 ```
-https://go.templeunderground.com/es/?utm_campaign=poster-morristown-2025-es
+https://your-production-domain/es/?utm_campaign=poster-morristown-2025-es
 ```
 
 Campaign variants (future):
 
 ```
-https://go.templeunderground.com/en/?utm_campaign=boxing-flyer
+https://your-production-domain/en/?utm_campaign=boxing-flyer
 ```
 
 Generate QR PNG/SVG with any tool (qr.io, Canva, print shop) using the URLs above.

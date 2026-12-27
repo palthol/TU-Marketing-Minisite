@@ -58,11 +58,11 @@ const { slides, label } = Astro.props;
         {slides.map((slide, index) => (
           <li class="why-carousel__slide" aria-hidden={index === 0 ? 'false' : 'true'}>
             <picture>
-              <source media="(min-width: 768px)" srcset={whyImageSrc(slide.base, 768)} type="image/webp" />
-              <source srcset={whyImageSrc(slide.base, 480)} type="image/webp" />
+              <source media="(min-width: 768px)" srcset={whyImageSrc(slide.base, 1200)} type="image/webp" />
+              <source srcset={`${whyImageSrc(slide.base, 768)} 768w, ${whyImageSrc(slide.base, 480)} 480w`} type="image/webp" />
               <img
                 class="why-carousel__image"
-                src={whyImageSrc(slide.base, 480)}
+                src={whyImageSrc(slide.base, 768)}
                 alt={slide.alt}
                 loading={index === 0 ? 'eager' : 'lazy'}
                 decoding="async"

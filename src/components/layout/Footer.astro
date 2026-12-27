@@ -1,9 +1,8 @@
 ---
-import CtaLink from '@/components/CtaLink.astro';
 import { siteConfig } from '@/config/site';
 import type { Dictionary } from '@/lib/i18n';
 import type { Locale } from '@/lib/i18n';
-import { alternateLocale, localePath } from '@/lib/urls';
+import { alternateLocale, legalPath, localePath } from '@/lib/urls';
 
 interface Props {
   locale: Locale;
@@ -12,35 +11,49 @@ interface Props {
 
 const { locale, copy } = Astro.props;
 const year = new Date().getFullYear();
+const { business, socials } = siteConfig;
 ---
 
-<footer class="border-t border-temple-snow/10 bg-temple-charcoal/40 py-12">
-  <div class="container-shell flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
-    <div>
-      <p class="font-semibold text-temple-snow">{siteConfig.business.name}</p>
-      <p class="mt-2 text-sm text-temple-snow/70">{siteConfig.business.addressLine1}</p>
-      <p class="text-sm text-temple-snow/70">{copy.address.line2}</p>
-      <p class="text-sm text-temple-snow/70">{siteConfig.business.cityStateZip}</p>
-      <p class="mt-2 text-sm text-temple-snow/70">{siteConfig.business.phone}</p>
-      <p class="text-sm text-temple-snow/70">{siteConfig.business.email}</p>
+<footer class="site-footer">
+  <div class="container-shell site-footer__grid">
+    <div class="site-footer__brand">
+      <img
+        src="/assets/tu-wordmark-a2-full.svg"
+        alt="TEMPLE UNDERGROUND — Boxing · Brazilian Jiu-Jitsu"
+        class="site-footer__lockup"
+        width="2216"
+        height="425"
+      />
+      <p class="site-footer__address">{copy.address.footerLine}</p>
+      <p class="site-footer__meta">{business.cityStateZip}</p>
+      <p class="site-footer__meta">
+        <a href={`tel:${business.phoneTel}`} data-track="cta_call">{business.phone}</a>
+      </p>
+      <p class="site-footer__meta site-footer__meta--email">
+        <a href={`mailto:${business.email}`} data-track="cta_email">{business.email}</a>
+      </p>
     </div>
-    <div class="flex flex-col gap-2 text-sm">
-      <a href={localePath(alternateLocale(locale))} class="text-temple-accent">
+    <nav class="site-footer__nav" aria-label="Footer">
+      <a href={localePath(alternateLocale(locale))} class="site-footer__link">
         {copy.nav.langSwitch}
       </a>
-      <CtaLink
-        href={siteConfig.urls.primaryWebsite}
-        event="cta_main_site"
-        variant="link"
-        class="!inline-flex w-fit"
+      <a
+        href={socials.facebook}
+        class="site-footer__link"
         target="_blank"
         rel="noopener noreferrer"
       >
-        {copy.nav.mainSite}
-      </CtaLink>
-    </div>
+        {copy.footer.facebook}
+      </a>
+      <a href={legalPath(locale, 'privacy')} class="site-footer__link">
+        {copy.footer.privacy}
+      </a>
+      <a href={legalPath(locale, 'terms')} class="site-footer__link">
+        {copy.footer.terms}
+      </a>
+    </nav>
   </div>
-  <p class="container-shell mt-8 text-xs text-temple-snow/50">
+  <p class="container-shell site-footer__legal">
     © {year} {siteConfig.business.name}. {copy.footer.rights}
   </p>
 </footer>
