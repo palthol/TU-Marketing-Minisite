@@ -6,7 +6,12 @@ interface Props {
 }
 
 const { copy } = Astro.props;
-const tiers = [copy.pricing.tier100, copy.pricing.tier150, copy.pricing.tier200];
+const tiers = [
+  copy.pricing.tier100,
+  copy.pricing.tier150,
+  copy.pricing.tier200,
+  copy.pricing.tier400,
+];
 ---
 
 <section id="pricing" class="scroll-mt-20 pricing-section">
@@ -31,9 +36,10 @@ const tiers = [copy.pricing.tier100, copy.pricing.tier150, copy.pricing.tier200]
       <div class="pricing-monthly-intro__divider" aria-hidden="true"></div>
     </div>
 
-    <div class="mt-6 grid gap-4 md:grid-cols-3">
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 pricing-tier-grid">
       {tiers.map((tier) => (
-        <article class="info-card">
+        <article class="info-card info-card--tier">
+          <h3 class="info-card__title">{tier.name}</h3>
           <p class="pricing-amount">
             {tier.price}
             <span class="pricing-amount__per">{tier.per}</span>

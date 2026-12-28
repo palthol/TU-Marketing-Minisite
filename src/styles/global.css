@@ -635,6 +635,19 @@ a {
   max-width: 28rem;
 }
 
+.info-card--tier {
+  min-width: 0;
+}
+
+.pricing-tier-grid {
+  width: 100%;
+}
+
+.pricing-tier-grid .pricing-amount {
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  overflow-wrap: anywhere;
+}
+
 .info-card__title {
   margin: 0;
   font-family: var(--font-display);
