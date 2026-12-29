@@ -128,24 +128,71 @@ a {
 
 .site-header__inner {
   display: flex;
-  height: 4rem;
+  min-width: 0;
+  min-height: 4.5rem;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.75rem;
+  padding-block: 0.5rem;
 }
 
 .site-lockup {
   display: flex;
   min-width: 0;
-  flex: 1 1 auto;
+  flex: 0 1 auto;
+  flex-direction: column;
   align-items: center;
+  width: clamp(12.5rem, 55vw, 14.0625rem);
+  max-width: 100%;
 }
 
 .site-lockup__nav {
   display: block;
-  height: 1.25rem;
-  width: auto;
-  max-width: min(58vw, 15.5rem);
+  width: 100%;
+  height: auto;
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid var(--color-temple-accent);
+}
+
+.site-lockup__subline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55em;
+  margin: 0.18rem 0 0;
+  max-width: 100%;
+  font-family: var(--font-display);
+  font-size: 0.6875rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--color-temple-bone);
+}
+
+.site-lockup__word {
+  letter-spacing: 0.14em;
+}
+
+.site-lockup__word::after {
+  content: '';
+  display: inline-block;
+  width: 0;
+  margin-left: -0.14em;
+}
+
+.site-lockup__dot {
+  width: 0.28em;
+  height: 0.28em;
+  flex-shrink: 0;
+  background: var(--color-temple-gold);
+  border-radius: 50%;
+}
+
+@media (min-width: 390px) {
+  .site-lockup__subline {
+    font-size: 0.75rem;
+  }
 }
 
 .site-header__nav {
@@ -170,9 +217,21 @@ a {
     display: flex;
   }
 
-  .site-lockup__nav {
-    height: 1.375rem;
-    max-width: 18rem;
+  .site-lockup {
+    width: 15.625rem;
+    max-width: 16.25rem;
+  }
+
+  .site-lockup__subline {
+    font-size: 0.875rem;
+  }
+
+  .site-lockup__word {
+    letter-spacing: 0.16em;
+  }
+
+  .site-lockup__word::after {
+    margin-left: -0.16em;
   }
 }
 
@@ -185,7 +244,7 @@ a {
   flex-direction: column;
   align-items: stretch;
   justify-content: flex-end;
-  min-height: calc(100svh - 4rem);
+  min-height: calc(100svh - 4.5rem);
 }
 
 .hero-bg {
