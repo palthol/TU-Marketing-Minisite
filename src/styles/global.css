@@ -139,16 +139,42 @@ a {
 .site-lockup {
   display: flex;
   min-width: 0;
-  flex: 1 1 auto;
-  align-items: center;
+  flex: 0 1 auto;
+  flex-direction: column;
+  align-items: stretch;
+  width: clamp(12.5rem, 55vw, 14.0625rem);
+  max-width: 100%;
 }
 
 .site-lockup__nav {
   display: block;
-  width: clamp(12.5rem, 55vw, 14.0625rem);
-  max-width: 100%;
+  width: 100%;
   height: auto;
-  flex-shrink: 0;
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid var(--color-temple-accent);
+}
+
+.site-lockup__subline {
+  display: block;
+  margin: 0.18rem 0 0;
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-size: 0.6875rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: 0.08em;
+  text-align: justify;
+  text-align-last: justify;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--color-temple-bone);
+}
+
+@media (min-width: 390px) {
+  .site-lockup__subline {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+  }
 }
 
 .site-header__nav {
@@ -174,13 +200,13 @@ a {
   }
 
   .site-lockup {
-    flex: 0 1 auto;
-  }
-
-  .site-lockup__nav {
     width: 15.625rem;
     max-width: 16.25rem;
-    height: auto;
+  }
+
+  .site-lockup__subline {
+    font-size: 0.875rem;
+    letter-spacing: 0.12em;
   }
 }
 
