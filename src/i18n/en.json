@@ -1,6 +1,6 @@
 {
   "seo": {
-    "title": "Temple Underground | Free First Class — Boxing & BJJ",
+    "title": "Temple Underground | Free First Class — Boxing & Brazilian Jiu-Jitsu",
     "description": "Temple Underground in Morristown, Tennessee. Coach-led boxing and Brazilian Jiu-Jitsu. Your first class is free."
   },
   "nav": {
@@ -19,7 +19,7 @@
   "hero": {
     "eyebrow": "Morristown, Tennessee",
     "title": "TEMPLE UNDERGROUND",
-    "subtitle": "Boxing & Jiu-Jitsu",
+    "subtitle": "Boxing & Brazilian Jiu-Jitsu",
     "bookTrial": "Book free class",
     "call": "Call",
     "text": "Text",
@@ -40,7 +40,7 @@
   },
   "coach": {
     "eyebrow": "The gym",
-    "title": "Coach-led boxing and BJJ in Morristown",
+    "title": "Coach-led boxing and Brazilian Jiu-Jitsu in Morristown",
     "body": "Temple Underground is a coach-led room for boxing and Brazilian Jiu-Jitsu. Classes work breath, structure, and practical skill — for first-timers and the competition team.",
     "photos": [
       "Two athletes drilling Brazilian Jiu-Jitsu in gi on the blue mats at Temple Underground, boxing ring in the background.",
@@ -267,7 +267,7 @@
         "Boxing gloves",
         "Hand wraps",
         "Mouthpiece",
-        "BJJ or judo gi / kimono"
+        "Brazilian Jiu-Jitsu or judo gi / kimono"
       ],
       "etiquetteTitle": "Gym etiquette",
       "etiquetteItems": [
